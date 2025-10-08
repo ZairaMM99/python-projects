@@ -33,6 +33,14 @@ Calculates the total price of a pizza order based on size and toppings.
 Helps divide the bill and calculate tips easily.  
 🧮 Practice: math operations and formatted output.
 
+### 🧮 6. FizzBuzz (`FizzBuzz.py`)
+Classic FizzBuzz challenge printing numbers 1–100, replacing multiples of 3 with "Fizz", 5 with "Buzz", and both with "FizzBuzz".
+🧮 Practice: for loops, if/elif/else statements, and logical operators.
+
+### 🔐 7. Password Generator (`Password Generator.py`)
+Generates secure passwords based on user input for letters, numbers, and symbols.
+🧮 Practice: lists and loops, random module, user input handling, and dynamic character combination.
+
 ---
 
 ## 🧠 Technologies Used
